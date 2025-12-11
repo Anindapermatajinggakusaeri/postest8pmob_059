@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "514112002566",
+    "firebase_url": "https://postestpmob8aninda059-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "postestpmob8aninda059",
+    "storage_bucket": "postestpmob8aninda059.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514112002566:android:517085c9b45265c0c78187",
+        "android_client_info": {
+          "package_name": "com.aninda.postest8pmob_059"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtZWTw0o2iW0_fHhXsOnAOIgUo9D5iNlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
